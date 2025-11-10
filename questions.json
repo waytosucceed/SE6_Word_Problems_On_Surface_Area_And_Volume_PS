@@ -1,0 +1,233 @@
+{
+  "heading": "Word Problems On Surface Area and Volume",
+  "topics": [
+    {
+        "heading": "Word Problems On Surface Area and Volume",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["A rectangular sandbox is 4 m long and 3 m wide. It has to be filled with sand up to a depth of 15 cm. How many cubic metres of sand will be required?"],
+    "options": [
+      {"text": "1.6"},
+      {"text": "1.8"},
+      {"text": "2.2"},
+      {"text": "1.2"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["The length, width, and height of a box are in the ratio 5 : 3 : 2. The total surface area is 6200 cm². What is the width of the box?"],
+    "options": [
+      {"text": "30 cm"},
+      {"text": "60 cm"},
+      {"text": "45 cm"},
+      {"text": "50 cm"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["A wall of size 5 m long, 4 m high, and 0.4 m thick is to be made. Each brick measures 20 cm × 10 cm × 8 cm, and mortar takes up 10% of the wall’s volume. How many bricks are needed?"],
+    "options": [
+      {"text": "12,000"},
+      {"text": "4,500"},
+      {"text": "4,125"},
+      {"text": "11,500"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["A rectangular steel beam is 8 m long, 50 cm wide, and 30 cm deep. If the weight of steel is 40 kg per cubic metre, find the beam’s total weight."],
+    "options": [
+      {"text": "45 kg"},
+      {"text": "46 kg"},
+      {"text": "48 kg"},
+      {"text": "60 kg"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["Two identical cubes, each of 10 cm edge, are joined together side by side to form a single box. Find the total outer region that needs to be wrapped."],
+    "options": [
+      {"text": "800 cm²"},
+      {"text": "900 cm²"},
+      {"text": "1,000 cm²"},
+      {"text": "1,200 cm²"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["A large cube of side 5 cm is cut into smaller cubes of side 1 cm. What is the total surface area of all the small cubes?"],
+    "options": [
+      {"text": "750 cm²"},
+      {"text": "900 cm²"},
+      {"text": "600 cm²"},
+      {"text": "750 cm²"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["Riya has a cube-shaped gift box. The perimeter of one of its square faces is 40 cm. She wants to know how much space the box can hold inside."],
+    "options": [
+      {"text": "800 cm³"},
+      {"text": "1000 cm³"},
+      {"text": "600 cm³"},
+      {"text": "820 cm³"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["The edge of a cube-shaped aquarium is such that the perimeter around its square top measures 80 cm. Find the total water capacity of the aquarium."],
+    "options": [
+      {"text": "8000 cm³"},
+      {"text": "1000 cm³"},
+      {"text": "6000 cm³"},
+      {"text": "8200 cm³"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["Each brick measures 25 cm × 12.5 cm × 7.5 cm. A contractor is building a wall of 15 m length, 1.8 m height, and 37.5 cm thickness. Ignoring gaps, how many bricks will he need?"],
+    "options": [
+      {"text": "4404"},
+      {"text": "4320"},
+      {"text": "6020"},
+      {"text": "6460"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["Three solid metal cubes of edges 1 cm, 6 cm, and 8 cm are melted together and recast into a single cube. Find the edge of the new cube."],
+    "options": [
+      {"text": "1 cm"},
+      {"text": "5 cm"},
+      {"text": "9 cm"},
+      {"text": "10 cm"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": ["The surface area of a cube is 216 cm². What is its volume?"],
+    "options": [
+      {"text": "36 cm³"},
+      {"text": "64 cm³"},
+      {"text": "216 cm³"},
+      {"text": "218 cm³"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": ["A rectangular pool has length 12 m, width 8 m, depth 2 m. It will be filled completely with water and painted inside. The cost of water is $2 per m³, and paint costs $30 per m². If the owner has a budget of $4,500, will it be enough?"],
+    "options": [
+      {"text": "Yes, $1,240 left"},
+      {"text": "Yes, $1,160 left"},
+      {"text": "No, short by $1,160"},
+      {"text": "No, short by $1,240"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": ["The surface area of a cube is 294 cm². What is its volume?"],
+    "options": [
+      {"text": "294 cm³"},
+      {"text": "441 cm³"},
+      {"text": "686 cm³"},
+      {"text": "343 cm³"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": ["A large wooden container of size 8 m × 7 m × 6 m is used to store small rectangular boxes, each of size 8 cm × 7 cm × 6 cm. If the boxes fit perfectly without gaps, what is the maximum number of small boxes that can fit inside?"],
+    "options": [
+      {"text": "1,000,000"},
+      {"text": "100,000"},
+      {"text": "10,000"},
+      {"text": "1,000"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["A rectangular tank has a length of 40 cm, a width of 25 cm. Its height is 10 cm less than its length. It is half full of water. How much more water is needed to fill it completely?"],
+    "options": [
+      {"text": "12,000 cm³"},
+      {"text": "15,000 cm³"},
+      {"text": "20,000 cm³"},
+      {"text": "25,000 cm³"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": ["A cube-shaped gift box of side 30 cm is to be filled with smaller cube boxes of side 5 cm. Each small box costs $5, and wrapping the big box costs $2 per 100 cm². Lina has $1,100. Can she afford all the small boxes and the wrapping paper?"],
+    "options": [
+      {"text": "Yes, and she will have $62 left"},
+      {"text": "Yes, and she will have $88 left"},
+      {"text": "No, she is short by $62"},
+      {"text": "No, she is short by $88"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": ["A rectangular chocolate box measures 24 cm × 12 cm × 8 cm. It will be completely filled with small cubical chocolates each of side 2 cm. Each chocolate costs $6, and the box is to be wrapped fully using paper that costs $2 per 100 cm². Find the total cost of chocolates and wrapping together."],
+    "options": [
+      {"text": "$1,701.6"},
+      {"text": "$1,751.8"},
+      {"text": "$1,751.4"},
+      {"text": "$1,751.04"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 18,
+    "question": ["Container A (rectangular box) measures 25 cm × 10 cm × 16 cm, and Container B (rectangular box) measures 20 cm × 10 cm × 12 cm. Container A is filled to the top, and some water is poured into Container B until both have the same height of water. What is the equal water height?"],
+    "options": [
+      {"text": "8.9 cm"},
+      {"text": "9.5 cm"},
+      {"text": "10 cm"},
+      {"text": "11 cm"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": ["A fish tank in the shape of a rectangular box has length = 100 cm, width = 50 cm, and height = 60 cm. It was earlier cleaned up to half its height. Now it is half-filled with water, and the owner wants to clean the remaining inner part above the water level. Find the total inside region that needs cleaning."],
+    "options": [
+      {"text": "12,500 cm²"},
+      {"text": "13,000 cm²"},
+      {"text": "14,000 cm²"},
+      {"text": "15,000 cm²"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": ["Container A (rectangular box) measures 30 cm × 15 cm × 10 cm, Container B (rectangular box) measures 25 cm × 15 cm × 8 cm. Container A is full of water. Some water is poured into Container B until the height of water is the same in both containers. Find the common height of water."],
+    "options": [
+      {"text": "4 cm"},
+      {"text": "5 cm"},
+      {"text": "7.45 cm"},
+      {"text": "5.45 cm"}
+    ],
+    "answer": 3
+  }
+]
+
+
+
+      }
+  ]
+}
